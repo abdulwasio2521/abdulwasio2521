@@ -1,47 +1,13 @@
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fabdulwasio2521&style=flat)](https://rankistan.dev/#abdulwasio2521)
+<p align="center"><img src="https://prettygit.com/api/card?type=scene&username=abdulwasio2521&theme=glass&scene=lanyard&v=12" alt="Hero scene" width="100%" /></p>
 
-<h1>👋 Hi, I'm Wasi!</h1>
+<p align="center"><img src="https://prettygit.com/api/card?type=about&username=abdulwasio2521&theme=skin-lanyard&v=12" alt="About" width="100%" /></p>
 
-<p align="center">
-<code><b>Software Engineering Student</b></code> •
-<code><b>Java Developer</b></code> •
-<code><b>C++ Developer</b></code> •
-<code><b>Fronted Developer</b></code>
-</p>
+<p align="center"><a href="https://github.com/abdulwasio2521?tab=overview"><img src="https://prettygit.com/api/card?type=stats&username=abdulwasio2521&theme=skin-lanyard&v=12" alt="GitHub stats" width="100%" /></a></p>
 
-<p align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Java+%26+C%2B%2B+Developer;Learning+SQL+%26+Web+Development;Building+Projects+with+Code;Learn+%E2%80%A2+Build+%E2%80%A2+Grow" alt="Typing SVG" />
-</a>
-</p>
+<p align="center"><a href="https://github.com/abdulwasio2521?tab=repositories&amp;sort=stargazers"><img src="https://prettygit.com/api/card?type=languages&username=abdulwasio2521&theme=skin-lanyard&v=12" alt="Top languages" width="100%" /></a></p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=abdulwasio2521&label=⚡%20Profile%20Views&color=ec4899&style=for-the-badge" alt="Profile Views" />
-</p>
+<p align="center"><a href="https://github.com/abdulwasio2521?tab=overview"><img src="https://prettygit.com/api/card?type=activity&username=abdulwasio2521&theme=skin-lanyard&v=12" alt="Contribution activity" width="100%" /></a></p>
 
-</div>
+<p align="center"><a href="https://github.com/abdulwasio2521?tab=repositories"><img src="https://prettygit.com/api/card?type=projects&username=abdulwasio2521&theme=skin-lanyard&count=4&v=12" alt="Projects" width="100%" /></a></p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<h2>✨ About Me</h2>
-
-<p>
-I am a <b>Software Engineering student</b> passionate about programming,
-problem solving, and building practical software projects.<br/>
-I enjoy working with <b>Java, C++, SQL, HTML, Git, and GitHub</b> while continuously
-exploring new technologies and improving my development skills.
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<h2>📊 GitHub Activity & Analytics</h2>
-
-<img src="https://github-readme-stats.shion.dev/api?username=abdulwasio2521&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="Wasio's GitHub Stats" width="49%" />
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=abdulwasio2521&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" width="49%" />
-
-</div>
+<p align="right"><sub>Made with <a href="https://prettygit.com">PrettyGit</a></sub></p>
